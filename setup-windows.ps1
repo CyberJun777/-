@@ -8,9 +8,11 @@ if (-not $nodeVer) {
   Write-Host "[!] Node.js가 없습니다. https://nodejs.org 에서 24 LTS를 설치한 뒤 다시 실행하세요." -ForegroundColor Red
   exit 1
 }
-$major = [int]($nodeVer.TrimStart('v').Split('.')[0])
-if ($major % 2 -eq 1 -or $major -lt 22) {
+$parts = $nodeVer.TrimStart('v').Split('.')
+$major = [int]$parts[0]; $minor = [int]$parts[1]
+if ($major % 2 -eq 1 -or $major -lt 22 -or ($major -eq 22 -and $minor -lt 18)) {
   Write-Host "[!] Node $nodeVer 는 지원되지 않습니다. 24 LTS를 설치하세요." -ForegroundColor Yellow
+  exit 1
 } else { Write-Host "[OK] Node $nodeVer" -ForegroundColor Green }
 
 # 2) TouchDesigner 컴포넌트 다운로드

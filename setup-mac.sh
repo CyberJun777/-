@@ -8,8 +8,9 @@ if ! command -v node >/dev/null; then
   echo "[!] Node.js가 없습니다. https://nodejs.org 에서 24 LTS를 설치한 뒤 다시 실행하세요."; exit 1
 fi
 major=$(node -p 'process.versions.node.split(".")[0]')
-if (( major % 2 == 1 || major < 22 )); then
-  echo "[!] Node $(node -v) 는 지원되지 않습니다. 24 LTS를 설치하세요."
+minor=$(node -p 'process.versions.node.split(".")[1]')
+if (( major % 2 == 1 || major < 22 || (major == 22 && minor < 18) )); then
+  echo "[!] Node $(node -v) 는 지원되지 않습니다. 24 LTS를 설치하세요."; exit 1
 else echo "[OK] Node $(node -v)"; fi
 
 # 2) TouchDesigner 컴포넌트 다운로드
