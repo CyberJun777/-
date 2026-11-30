@@ -1,0 +1,30 @@
+{
+  "communities": {
+    "0": [
+      "setup_mac",
+      "setup_mac_sh__entry"
+    ],
+    "1": [
+      "setup_windows"
+    ]
+  },
+  "cohesion": {
+    "0": 1.0,
+    "1": 1.0
+  },
+  "gods": [
+    {
+      "id": "setup_mac_sh__entry",
+      "label": "setup-mac.sh script",
+      "degree": 1
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "no_signal",
+      "question": null,
+      "why": "Not enough signal to generate questions. This usually means the corpus has no AMBIGUOUS edges, no bridge nodes, no INFERRED relationships, and all communities are tightly cohesive. Add more files or run with --mode deep to extract richer edges."
+    }
+  ]
+}

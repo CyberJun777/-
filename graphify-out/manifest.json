@@ -1,0 +1,14 @@
+{
+  "setup-mac.sh": {
+    "mtime": 1796023197.9695857,
+    "seen": 1796023803.4471266,
+    "ast_hash": "549fbdef8df416bf670605447e536483",
+    "semantic_hash": "549fbdef8df416bf670605447e536483"
+  },
+  "setup-windows.ps1": {
+    "mtime": 1796023197.9695857,
+    "seen": 1796023803.4471343,
+    "ast_hash": "ccf894fae57a7da732567853455b5a6c",
+    "semantic_hash": "ccf894fae57a7da732567853455b5a6c"
+  }
+}
